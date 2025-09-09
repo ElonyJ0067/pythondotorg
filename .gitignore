@@ -28,3 +28,11 @@ __pycache__
 .envrc
 .state/
 scripts/
+# Local
+.env
+.env.local
+node_modules/
+dist/
+build/
+*.log
+.DS_Store
