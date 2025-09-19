@@ -28,3 +28,5 @@ def initial_data():
     return {
         "pages": PageFactory.create_batch(size=50),
     }
+
+# Code optimized
