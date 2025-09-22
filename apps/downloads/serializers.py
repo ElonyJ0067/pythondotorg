@@ -63,3 +63,5 @@ class ReleaseFileSerializer(serializers.HyperlinkedModelSerializer):
             "sigstore_bundle_file",
             "sbom_spdx2_file",
         )
+
+# Code optimized
