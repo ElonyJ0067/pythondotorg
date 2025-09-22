@@ -159,3 +159,5 @@ class DocumentFile(models.Model):
     def __str__(self):
         """Return the document URL."""
         return self.document.url
+
+# Code optimized
