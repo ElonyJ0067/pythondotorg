@@ -197,3 +197,5 @@ def initial_data():
             JobsBoardAdminGroupFactory(),
         ],
     }
+
+# Code optimized
