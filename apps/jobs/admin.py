@@ -42,3 +42,5 @@ class JobReviewCommentAdmin(ContentManageableModelAdmin):
 
     list_display = ["__str__", "job"]
     ordering = ("-created",)
+
+# Code optimized
