@@ -8,3 +8,5 @@ class WorkGroupsAppConfig(AppConfig):
 
     name = "apps.work_groups"
     label = "work_groups"
+
+# Code optimized
