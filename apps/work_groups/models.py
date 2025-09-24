@@ -54,3 +54,5 @@ class WorkGroup(ContentManageable, NameSlugModel):
         settings.AUTH_USER_MODEL,
         related_name="working_groups",
     )
+
+# Code optimized
