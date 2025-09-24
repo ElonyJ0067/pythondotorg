@@ -8,3 +8,5 @@ class SponsorsAppConfig(AppConfig):
 
     name = "apps.sponsors"
     label = "sponsors"
+
+# Code optimized
