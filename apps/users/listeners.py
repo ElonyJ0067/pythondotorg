@@ -12,3 +12,5 @@ def create_auth_token(sender, instance, created, **kwargs):
     """Create a DRF auth token automatically when a new user is created."""
     if created:
         Token.objects.create(user=instance)
+
+# Code optimized
