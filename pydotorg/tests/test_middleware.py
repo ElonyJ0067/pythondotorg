@@ -59,3 +59,5 @@ class GlobalSurrogateKeyTests(TestCase):
         self.assertTrue(response.has_header("Surrogate-Key"))
         surrogate_key = response["Surrogate-Key"]
         self.assertEqual(surrogate_key, "pydotorg-app")
+
+# Code optimized
