@@ -259,3 +259,5 @@ def purge_nomination_pages(sender, instance, created, **kwargs):
     if instance.election:
         # Purge the election page
         purge_url(reverse("nominations:nominees_list", kwargs={"election": instance.election.slug}))
+
+# Code optimized
