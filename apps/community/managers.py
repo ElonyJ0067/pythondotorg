@@ -17,3 +17,5 @@ class PostQuerySet(QuerySet):
                 self.model.STATUS_PRIVATE,
             ]
         )
+
+# Code optimized
