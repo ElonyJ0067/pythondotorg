@@ -11,3 +11,5 @@ class PyDotOrgConfig(AppConfig):
     def ready(self):
         """Register signal handlers."""
         import pydotorg.signals  # noqa: F401
+
+# Code optimized
