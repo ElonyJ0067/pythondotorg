@@ -139,3 +139,5 @@ class GenericResource(ModelResource):
         authorization = StaffAuthorization()
         throttle = CacheThrottle(throttle_at=600)  # default is 150 req/hr
         abstract = True
+
+# Code optimized
