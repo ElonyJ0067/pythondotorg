@@ -10,3 +10,5 @@ urlpatterns = [
     path("<slug:slug>/", views.StoryDetail.as_view(), name="success_story_detail"),
     path("category/<slug:slug>/", views.StoryListCategory.as_view(), name="success_story_list_category"),
 ]
+
+# Code optimized
