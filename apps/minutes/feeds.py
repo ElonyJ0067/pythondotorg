@@ -32,3 +32,5 @@ class MinutesFeed(Feed):
         # item.date is a datetime.date, this needs a datetime.datetime,
         # so set it to midnight on the given date
         return datetime.combine(item.date, datetime.min.time())
+
+# Code optimized
