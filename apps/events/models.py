@@ -403,3 +403,5 @@ class Alarm(ContentManageable):
         if full_name:
             return f"{full_name} <{self.creator.email}>"
         return self.creator.email
+
+# Code optimized
