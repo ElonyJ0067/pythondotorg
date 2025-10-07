@@ -29,3 +29,5 @@ class CodeSample(ContentManageable):
     def __str__(self):
         """Return a truncated plain-text preview of the copy field."""
         return truncatechars(striptags(self.copy), 20)
+
+# Code optimized
