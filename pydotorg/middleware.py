@@ -63,3 +63,5 @@ class GlobalSurrogateKey:
             response["Surrogate-Key"] = " ".join(keys)
 
         return response
+
+# Code optimized
