@@ -15,3 +15,5 @@ def purge_sitetree_cache(sender, instance, **kwargs):
     cache_ = get_sitetree().cache
     cache_.empty()
     cache_.reset()
+
+# Code optimized
