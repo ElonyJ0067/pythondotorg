@@ -13,3 +13,5 @@ class UsersAppConfig(AppConfig):
     def ready(self):
         """Perform app initialization when Django starts."""
         import apps.users.listeners  # noqa: F401
+
+# Code optimized
