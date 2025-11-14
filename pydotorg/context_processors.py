@@ -75,3 +75,5 @@ def user_nav_bar_links(request):
             )
 
     return {"USER_NAV_BAR": nav}
+
+# Code optimized
