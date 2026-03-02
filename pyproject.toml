@@ -30,7 +30,7 @@ dependencies = [
     "feedparser==6.0.11",
     "beautifulsoup4==4.12.3",
     "icalendar==4.0.7",
-    "chardet==4.0.0",
+    "chardet==6.0.0.post1",
     "celery[redis]==5.4.0",
     "django-celery-beat==2.8.1",
     "django-imagekit==5.0",
