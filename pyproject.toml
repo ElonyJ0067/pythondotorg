@@ -52,7 +52,7 @@ dependencies = [
     "django-polymorphic==4.1.0",
     "sorl-thumbnail==12.11.0",
     "django-extensions==3.2.3",
-    "django-import-export==2.7.1",
+    "django-import-export==4.4.0",
     "pypandoc==1.12",
     "panflute==2.3.1",
     "Unidecode==1.4.0",
